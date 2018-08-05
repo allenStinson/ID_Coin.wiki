@@ -53,8 +53,12 @@ Reports that claim a user is either fake or duplicate, or has registered false a
 Every vouch in trusted zone is executed by users as a transaction. Transactions gas expenditures can be reduced if users buffer their vouches and then submit them all in one transaction so that they do not have to pay gas for every single vouch.
 
 
-## Why we incentivizing people for their Activity score not their trust score?
+### Why we incentivizing people for their Activity score not their trust score?
 
 We need people to be active in bringing their friends to the system. Expecting friends to encourage a user to vouch for them seems not to be logical.
 Moreover people are more active if their activity benefits themselves rather than benefiting their friends or others.
 also, trust score has a limited range. So the users with high trust scores would be less and less encouraged to be active.
+
+
+***
+
