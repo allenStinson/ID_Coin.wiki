@@ -62,3 +62,17 @@ Every time two IDs are reported to be duplicate, both users need to attend a bri
 Jury members are incentivised with a fixed amount of reporters’ deposits. The minority of jury members who misjudge reports in their vote for consensus will suffer consequences. Reported users will receive a part of the reporters deposit or collateral in case reports against them are proved wrong. Users can make a handsome amount of deposit if they want to make objections to jury decisions. Their report will then be reviewed by a larger number of users as a new jury.
 
 Other reports concern registering false activity scores. If a user’s activity score is reported as false by a number of users, and true by some others, the winning consensus will be incentivized by a percent of the tokens created each time. There are time limits for saving activity scores and for reporting false ones. Users who are proven to have added false activity scores will lose their eligibility for receiving coins in that turn and their collateral will be awarded to the reporters.
+
+
+
+***
+# FAQ
+### What if a user runs out collateral?
+In case users’ collateral falls below the minimum amount, they are no longer eligible for receiving coins, and their IDs will be deactivated, yet they are still able to reactivate their IDs by providing the required collateral. The activity score, however, is not affected by collateral. 
+
+### What reduces collateral?
+Reports that claim a user is either fake or duplicate, or has registered false activity score on the smart contract will put collateral at jeopardy. Unless the user provides essential evidence to prove the reports wrong, collateral will be at stake. Furthermore, vouching for fake IDs results in losing a part of the collateral for the voucher. 
+
+### How does vouching take place?
+Every vouch is executed by users as a transaction. Transactions gas expenditures can be reduced if users buffer their vouches and then submit them all in one transaction so that they do not have to pay gas for every single vouch.
+
